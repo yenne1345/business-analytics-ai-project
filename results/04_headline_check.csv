@@ -1,0 +1,52 @@
+check,source_file,source_value,check_value,abs_diff,tolerance,status,note
+n_rows,results/01_data_and_descriptives.csv,12330.0,12330.0,0.0,0.0,pass,row count
+revenue_true_share,results/01_data_and_descriptives.csv,0.15474452554744525,0.15474452554744525,0.0,1e-09,pass,purchases=1908
+count_VisitorType=Returning_Visitor,results/01_data_and_descriptives.csv,10551.0,10551.0,0.0,0.0,pass,session count
+count_VisitorType=New_Visitor,results/01_data_and_descriptives.csv,1694.0,1694.0,0.0,0.0,pass,session count
+count_VisitorType=Other,results/01_data_and_descriptives.csv,85.0,85.0,0.0,0.0,pass,session count
+count_Weekend=False,results/01_data_and_descriptives.csv,9462.0,9462.0,0.0,0.0,pass,session count
+count_Weekend=True,results/01_data_and_descriptives.csv,2868.0,2868.0,0.0,0.0,pass,session count
+rate_VisitorType=Returning_Visitor,results/01_data_and_descriptives.csv,0.1393232868922377,0.1393232868922377,0.0,1e-09,pass,unadjusted rate
+rate_VisitorType=New_Visitor,results/01_data_and_descriptives.csv,0.24911452184179456,0.24911452184179456,0.0,1e-09,pass,unadjusted rate
+rate_VisitorType=Other,results/01_data_and_descriptives.csv,0.18823529411764706,0.18823529411764706,0.0,1e-09,pass,unadjusted rate
+rate_Weekend=False,results/01_data_and_descriptives.csv,0.1489114352145424,0.1489114352145424,0.0,1e-09,pass,unadjusted rate
+rate_Weekend=True,results/01_data_and_descriptives.csv,0.17398884239888424,0.17398884239888424,0.0,1e-09,pass,unadjusted rate
+coef_const,results/03_model_and_adjusted.csv,-2.5691237277126953,-2.5691237277127046,9.325873406851315e-15,1e-06,pass,log-odds
+se_const,results/03_model_and_adjusted.csv,0.1865990545904951,0.1865990543397326,2.507625218584053e-10,1e-06,pass,standard error
+coef_visitor_returning,results/03_model_and_adjusted.csv,-0.5268405209857907,-0.5268405209857868,3.885780586188048e-15,1e-06,pass,log-odds
+se_visitor_returning,results/03_model_and_adjusted.csv,0.07230122528641406,0.07230122526138227,2.503178220258917e-11,1e-06,pass,standard error
+coef_visitor_other,results/03_model_and_adjusted.csv,0.21846103536884628,0.21846103536894082,9.453549054683208e-14,1e-06,pass,log-odds
+se_visitor_other,results/03_model_and_adjusted.csv,0.30769665868824597,0.3076966585936269,9.461909034058635e-11,1e-06,pass,standard error
+coef_weekend,results/03_model_and_adjusted.csv,0.07490245105583762,0.07490245105583719,4.3021142204224816e-16,1e-06,pass,log-odds
+se_weekend,results/03_model_and_adjusted.csv,0.05969459348290128,0.05969459344808754,3.48137352279565e-11,1e-06,pass,standard error
+coef_log1p_Administrative,results/03_model_and_adjusted.csv,0.028105302919319054,0.02810530291932022,1.1657341758564144e-15,1e-06,pass,log-odds
+se_log1p_Administrative,results/03_model_and_adjusted.csv,0.07292923555597146,0.07292923552416916,3.1802296907024186e-11,1e-06,pass,standard error
+coef_log1p_Administrative_Duration,results/03_model_and_adjusted.csv,0.027072150295326305,0.027072150295329816,3.5110803153770576e-15,1e-06,pass,log-odds
+se_log1p_Administrative_Duration,results/03_model_and_adjusted.csv,0.02693905912698879,0.026939059112604097,1.438469135472964e-11,1e-06,pass,standard error
+coef_log1p_Informational,results/03_model_and_adjusted.csv,0.0842044260368863,0.08420442603689328,6.980527267330672e-15,1e-06,pass,log-odds
+se_log1p_Informational,results/03_model_and_adjusted.csv,0.11600700691766806,0.11600700685302419,6.464387358739998e-11,1e-06,pass,standard error
+coef_log1p_Informational_Duration,results/03_model_and_adjusted.csv,0.012479225760241453,0.012479225760235293,6.160003063193642e-15,1e-06,pass,log-odds
+se_log1p_Informational_Duration,results/03_model_and_adjusted.csv,0.03138205223944971,0.03138205222183778,1.761193274552042e-11,1e-06,pass,standard error
+coef_log1p_ProductRelated,results/03_model_and_adjusted.csv,-0.04419526129060056,-0.04419526129060115,5.898059818321144e-16,1e-06,pass,log-odds
+se_log1p_ProductRelated,results/03_model_and_adjusted.csv,0.0558244165127907,0.05582441646216488,5.062582297821194e-11,1e-06,pass,standard error
+coef_log1p_ProductRelated_Duration,results/03_model_and_adjusted.csv,0.3006760273432199,0.30067602734322074,8.326672684688674e-16,1e-06,pass,log-odds
+se_log1p_ProductRelated_Duration,results/03_model_and_adjusted.csv,0.04280916523926019,0.04280916517981345,5.944673919788812e-11,1e-06,pass,standard error
+coef_BounceRates,results/03_model_and_adjusted.csv,-3.5682329045254355,-3.5682329045254098,2.5757174171303632e-14,1e-06,pass,log-odds
+se_BounceRates,results/03_model_and_adjusted.csv,3.54608536210729,3.546085332753178,2.935411202997784e-08,1e-06,pass,standard error
+coef_ExitRates,results/03_model_and_adjusted.csv,-23.72836898516656,-23.728368985166554,7.105427357601002e-15,1e-06,pass,log-odds
+se_ExitRates,results/03_model_and_adjusted.csv,2.4059445127644414,2.405944509475663,3.288778582799523e-09,1e-06,pass,standard error
+OR_visitor_returning,results/03_model_and_adjusted.csv,0.5904675956420933,0.5904675956420956,2.3314683517128287e-15,1e-06,pass,headline adjusted odds ratio
+OR_CI_low_visitor_returning,results/03_model_and_adjusted.csv,0.5124519550616076,0.5124519550867512,2.514366492789577e-11,1e-06,pass,Wald 95% lower bound
+OR_CI_high_visitor_returning,results/03_model_and_adjusted.csv,0.6803603304849118,0.6803603304515351,3.3376745811608544e-11,1e-06,pass,Wald 95% upper bound
+OR_weekend,results/03_model_and_adjusted.csv,1.0777790095520798,1.0777790095520792,6.661338147750939e-16,1e-06,pass,headline adjusted odds ratio
+OR_CI_low_weekend,results/03_model_and_adjusted.csv,0.9587769643200307,0.9587769643854512,6.542055785985212e-11,1e-06,pass,Wald 95% lower bound
+OR_CI_high_weekend,results/03_model_and_adjusted.csv,1.2115514208822067,1.2115514207995375,8.266920481503348e-11,1e-06,pass,Wald 95% upper bound
+adj_prob_VisitorType=New_Visitor,results/03_model_and_adjusted.csv,0.2126539011363893,0.21265390113639043,1.1379786002407855e-15,1e-06,pass,proportion
+adj_prob_VisitorType=Returning_Visitor,results/03_model_and_adjusted.csv,0.14296663134748397,0.14296663134748386,1.1102230246251565e-16,1e-06,pass,proportion
+adj_prob_VisitorType=Other,results/03_model_and_adjusted.csv,0.247096925329318,0.24709692532933394,1.5931700403370996e-14,1e-06,pass,proportion
+adj_prob_Weekend=False (weekday),results/03_model_and_adjusted.csv,0.15248315812855512,0.15248315812855512,0.0,1e-06,pass,proportion
+adj_prob_Weekend=True (weekend),results/03_model_and_adjusted.csv,0.16156860911752408,0.16156860911752552,1.4432899320127035e-15,1e-06,pass,proportion
+contrast_Returning_minus_New,results/03_model_and_adjusted.csv,-6.968726978890532,-6.968726978890658,1.2523315717771766e-13,1e-06,pass,percentage points (headline)
+contrast_Other_minus_New,results/03_model_and_adjusted.csv,3.444302419292872,3.444302419294351,1.4792611580105586e-12,1e-06,pass,percentage points
+contrast_Weekend_minus_Weekday,results/03_model_and_adjusted.csv,0.9085450988968957,0.90854509889704,1.4432899320127035e-13,1e-06,pass,percentage points
+no_unplanned_predictors,results/03_model_and_adjusted.csv,0.0,0.0,0.0,0.0,pass,"no PageValues, Month, SpecialDay or encoded identifiers in the model"

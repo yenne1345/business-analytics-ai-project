@@ -1,0 +1,43 @@
+section,item,level,n,n_events,value,ci_low,ci_high,note
+shape,n_rows,,,,12330.0,,,
+shape,n_columns,,,,18.0,,,
+schema,column,Administrative,12330.0,,0.0,,,dtype=int64; value=missing count
+schema,column,Administrative_Duration,12330.0,,0.0,,,dtype=float64; value=missing count
+schema,column,Informational,12330.0,,0.0,,,dtype=int64; value=missing count
+schema,column,Informational_Duration,12330.0,,0.0,,,dtype=float64; value=missing count
+schema,column,ProductRelated,12330.0,,0.0,,,dtype=int64; value=missing count
+schema,column,ProductRelated_Duration,12330.0,,0.0,,,dtype=float64; value=missing count
+schema,column,BounceRates,12330.0,,0.0,,,dtype=float64; value=missing count
+schema,column,ExitRates,12330.0,,0.0,,,dtype=float64; value=missing count
+schema,column,PageValues,12330.0,,0.0,,,dtype=float64; value=missing count
+schema,column,SpecialDay,12330.0,,0.0,,,dtype=float64; value=missing count
+schema,column,Month,12330.0,,0.0,,,dtype=str; value=missing count
+schema,column,OperatingSystems,12330.0,,0.0,,,dtype=int64; value=missing count
+schema,column,Browser,12330.0,,0.0,,,dtype=int64; value=missing count
+schema,column,Region,12330.0,,0.0,,,dtype=int64; value=missing count
+schema,column,TrafficType,12330.0,,0.0,,,dtype=int64; value=missing count
+schema,column,VisitorType,12330.0,,0.0,,,dtype=str; value=missing count
+schema,column,Weekend,12330.0,,0.0,,,dtype=bool; value=missing count
+schema,column,Revenue,12330.0,,0.0,,,dtype=int64; value=missing count
+rule,no_missing_values,pass,,,,,,0 missing cells
+rule,rule1_columns,pass,,,,,,18 columns; exact match to data/README.md: True
+rule,rule2_revenue_int01,pass,,,,,,"dtype=int64; values=[np.int64(0), np.int64(1)]"
+rule,rule2_weekend_bool,pass,,,,,,dtype=bool
+rule,rule3_page_counts_nonneg_int,pass,,,,,,"dtypes and minima: Administrative=int64, min=0; Informational=int64, min=0; ProductRelated=int64, min=0"
+rule,rule4_durations_nonneg,pass,,,,,,Administrative_Duration: min=0.0; Informational_Duration: min=0.0; ProductRelated_Duration: min=0.0 (units undocumented in the card)
+rule,rule6_row_count_12330,pass,,,,,,"12330 rows; dataset card reports 12,330"
+category,visitor_type_count,Returning_Visitor,10551.0,,,,,
+category,visitor_type_count,New_Visitor,1694.0,,,,,
+category,visitor_type_count,Other,85.0,,,,,
+category,weekend_count,False,9462.0,,,,,
+category,weekend_count,True,2868.0,,,,,
+category,month_categories,,,,10.0,,,"Aug, Dec, Feb, Jul, June, Mar, May, Nov, Oct, Sep"
+duplicates,exact_duplicate_rows,,125.0,,0.01013787510137875,,,identical across all 18 columns; retained. Not treated as evidence that the same user appears twice.
+drop,rows_dropped,,12330.0,,0.0,,,"before=12330, after=12330, dropped=0; reason: plan step 1 requires retaining all rows, no filters, merges or deduplication applied"
+descriptive,revenue_true_share,,12330.0,1908.0,0.15474452554744525,0.14846850895658126,0.16123560647040025,Wilson 95% CI; outcome Revenue=True (mapped from 1)
+descriptive,always_no_purchase_accuracy,,12330.0,1908.0,0.8452554744525548,,,baseline share predicted correctly by always predicting no purchase
+rate_visitor_type,purchase_rate,Returning_Visitor,10551.0,1470.0,0.1393232868922377,0.1328470154664346,0.1460620965563255,unadjusted association; Wilson 95% CI
+rate_visitor_type,purchase_rate,New_Visitor,1694.0,422.0,0.24911452184179456,0.22910188962332226,0.27026243819183027,unadjusted association; Wilson 95% CI
+rate_visitor_type,purchase_rate,Other,85.0,16.0,0.18823529411764706,0.1193214344488493,0.2841102436940299,unadjusted association; Wilson 95% CI
+rate_weekend,purchase_rate,False,9462.0,1409.0,0.1489114352145424,0.14188083682875144,0.15622699342559712,unadjusted association; Wilson 95% CI
+rate_weekend,purchase_rate,True,2868.0,499.0,0.17398884239888424,0.16055301586843518,0.18829683297805888,unadjusted association; Wilson 95% CI
